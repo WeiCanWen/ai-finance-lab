@@ -21,11 +21,9 @@
 
 ```
 fund-diagnosis-report-generator 基金诊断报告生成器/
-├── README.md
+├── README.md            # 项目说明与使用指南
+├── SKILL.md             # AI 识别与运行规则
 ├── requirements.txt     # 源码运行依赖（exe 已自带）
-├── 简易版使用说明.md   # 简明操作图文
-├── AI识别入口.md        # AI 如何识别并运行本项目的规则
-├── AI运行说明.md        # 两种运行方式说明
 ├── release/             # Windows 预编译 exe + _internal 依赖
 │   ├── 基金诊断报告生成器.exe
 │   └── _internal/
@@ -38,6 +36,8 @@ fund-diagnosis-report-generator 基金诊断报告生成器/
         ├── frontend/            # 前端页面：index.html / app.js / 样式
         └── scripts/             # 导出脚本 export_report.js
 ```
+
+> 📁 与 5.0 源文件夹对照：`core/`、`run_ttskill_summary.py`、`ttskill_summary.py` 已整理到 `src/` 下；`_internal/` 已整理到 `release/_internal/` 下；`outputs/` 为运行时输出，按 `.gitignore` 不入库。
 
 ## 🚀 怎么用
 
@@ -90,6 +90,10 @@ python src/run_summary.py 输入报告.json
 ```
 
 点击「生成 Summary」后，程序调用本机 ttskill 取数并逐只诊断。
+
+### 分享给别人
+
+可以直接发送整个项目文件夹；对方电脑需自行安装并登录 ttskill。若对方只是把文件夹交给已启用 ttskill 的 AI，AI 可直接按「方式 B」运行。
 
 ## 🪜 五步操作总览
 

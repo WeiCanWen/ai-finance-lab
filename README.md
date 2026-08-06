@@ -12,7 +12,7 @@
 
 | 项目 | 类型 | 路径 | 一句话说明 |
 |------|------|------|------------|
-| AI 金融实操指南 | 📚 文档 | [docs/ai-finance-playbook](./docs/ai-finance-playbook%20AI金融实操指南/README.md) | 各项目实操教程合集与演示说明 |
+| AI 金融实操指南 | 📚 文档 | [docs/ai-finance-playbook](./docs/ai-finance-playbook%20AI金融实操指南/) | 各项目实操教程合集与演示说明（含 HTML 演示稿） |
 | 基金诊断报告生成器 | 📊 工具 | [fund-diagnosis-report-generator](./fund-diagnosis-report-generator%20基金诊断报告生成器/README.md) | 输入基金组合，自动取数并生成手机竖版诊断 Summary |
 | 基金实时估值看板 | 💹 工具 | [fund-realtime-estimation](./fund-realtime-estimation%20基金实时估值/README.md) | 自建估值引擎，盘中实时估算基金净值并生成 HTML 看板 |
 | A 股公告筛选 Skill | 📢 Skill | [announcement-filter-skill](./announcement-filter-skill%20A股公告筛选/README.md) | 按股票池批量抓取 A 股公告标题 |

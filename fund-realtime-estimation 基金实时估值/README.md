@@ -76,8 +76,7 @@ fund-realtime-estimation 基金实时估值/
 ├── release/
 │   └── fund_realtime_estimation.exe   # Windows 预编译程序（无需 Python）
 └── assets/
-    ├── fund_estimation_dashboard.html  # 示例看板产物（由脚本运行生成）
-    └── fund_estimation_usage_guide.html  # 使用说明（浏览器打开查看）
+    └── fund_estimation_dashboard.html  # 示例看板产物（由脚本运行生成）
 ```
 
 ## ⚠️ 说明

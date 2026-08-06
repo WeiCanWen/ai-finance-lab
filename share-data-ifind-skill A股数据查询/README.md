@@ -26,21 +26,54 @@
 - 查询沪深 300 指数的成分股；
 - 查询比亚迪最近一个月的资金流向。
 
+## 🔐 本机凭据配置（PowerShell）
+
+不要把 iFinD 账号、密码或 Token 写入 Skill 文件或发送到聊天框。按 AI 提示在 **本机 PowerShell** 中配置环境变量：
+
+```powershell
+$ifindUser = Read-Host "请输入 iFinD 用户名"
+$ifindSecurePassword = Read-Host "请输入 iFinD 密码" -AsSecureString
+$ifindPointer = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($ifindSecurePassword)
+
+try {
+    $ifindPlainPassword = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ifindPointer)
+    [Environment]::SetEnvironmentVariable("IFIND_USERNAME", $ifindUser, "User")
+    [Environment]::SetEnvironmentVariable("IFIND_PASSWORD", $ifindPlainPassword, "User")
+}
+finally {
+    [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ifindPointer)
+    Remove-Variable ifindPlainPassword -ErrorAction SilentlyContinue
+}
+```
+
+配置完成后，关闭并重新打开 Codex，同时保持 iFinD 客户端处于登录状态。
+
 ## 🔄 数据源切换
 
 底层数据适配器可在 iFinD / Wind 间替换，使用者的自然语言提问方式保持不变。
+
+## 🗑️ 卸载与清理
+
+如不再使用，可让 Codex 卸载 Skill，或手动删除 `share-data-ifind-skill` 文件夹。如需清除本机保存的凭据与 SDK 路径：
+
+```powershell
+[Environment]::SetEnvironmentVariable("IFIND_USERNAME", $null, "User")
+[Environment]::SetEnvironmentVariable("IFIND_PASSWORD", $null, "User")
+[Environment]::SetEnvironmentVariable("IFIND_SDK_PATH", $null, "User")
+```
+
+卸载 Skill 不会删除 iFinD 客户端或 SDK 文件夹。
 
 ## 📂 目录结构
 
 ```
 share-data-ifind-skill A股数据查询/
 ├── README.md
-├── SKILL.md
+├── SKILL.md                 # Agent 行为与接口规则
 ├── requirements.txt         # 说明：iFinDPy 需通过 SDK 安装，pip 无法直接安装
-├── 使用教程.md              # 详细图文教程
 ├── config.example.json      # MCP 配置示例（不含真实凭证）
 ├── agents/
-│   └── openai.yaml           # Agent 配置（模型/行为约束）
+│   └── openai.yaml          # Agent 配置（模型/行为约束）
 ├── scripts/
 │   └── share_data_ifind.py
 └── references/
