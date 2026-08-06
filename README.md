@@ -2,6 +2,14 @@
 
 > AI + 金融的练习与工具合集：把基金诊断、实时估值、A 股公告筛选、iFinD 数据查询等能力，做成可运行、可复用的项目。
 
+> ## 👀 想看 PPT / 演示效果？点这里 ↓
+>
+> **不要**直接点开仓库里的 `.html` 文件（那样只会显示代码）。请点下面链接用浏览器看渲染好的效果：
+>
+> ### 🔗 https://weicanwen.github.io/ai-finance-lab/
+>
+> 这是「AI 金融项目介绍总汇」在线演示。手机 / 电脑浏览器打开即可翻看，无需下载。
+
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Visibility](https://img.shields.io/badge/visibility-public-blue)
 ![Topics](https://img.shields.io/badge/topics-ai%2Cfinance%2Cfund-orange)
