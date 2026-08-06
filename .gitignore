@@ -18,6 +18,8 @@ outputs/
 *.csv
 *.png
 *.jpg
+# 例外：docs/playbook 是 GitHub Pages 发布的实操指南网页，其图片必须入库，否则线上显示裂图
+!docs/playbook/images/*.png
 *.log
 
 # IDE
