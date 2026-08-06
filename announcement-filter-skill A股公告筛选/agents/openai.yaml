@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股公告筛选"
+  short_description: "按股票池和日期批量抓取A股公告标题"
+  default_prompt: "帮我查询指定股票池在指定日期范围内的A股公告，并按重要性和公告类别整理重点。"

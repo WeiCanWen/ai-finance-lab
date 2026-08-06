@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.spec
+.env
+.venv/
+venv/
+
+# 构建产物 / 可执行文件
+dist/
+build/
+*.exe
+
+# 运行输出（由脚本生成，不入库）
+data/
+output/
+outputs/
+*.xlsx
+*.csv
+*.png
+*.jpg
+*.log
+
+# 依赖清单（按需保留 requirements.txt）
+# 忽略本地虚拟环境
+
+# IDE
+.vscode/
+.idea/
+
+# 操作系统
+.DS_Store
+Thumbs.db
