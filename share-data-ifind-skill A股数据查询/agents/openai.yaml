@@ -1,0 +1,4 @@
+interface:
+  display_name: "iFinD A股数据"
+  short_description: "通过 iFinD 查询 A 股行情、财务、资金流向和指数成分"
+  default_prompt: "Use $share-data-ifind to query structured iFinD A-share market data."

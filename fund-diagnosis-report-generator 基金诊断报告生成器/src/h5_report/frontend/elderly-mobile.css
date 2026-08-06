@@ -1,0 +1,73 @@
+/* 竖屏适老版：核心结论放大，理由保持次级层次。 */
+.poster-header h1 { font-size: 56px; }
+.poster-header p { font-size: 23px; }
+.legend { font-size: 18px; }
+
+.metric > span { font-size: 24px; color: #52657e; }
+.metric > strong { font-size: 43px; }
+.metric small { font-size: 17px; line-height: 1.45; }
+.mini-track { height: 10px; }
+
+.portrait-summary { grid-template-columns: 126px 1fr; }
+.portrait-summary strong { font-size: 27px; }
+.portrait-summary p { font-size: 20px; line-height: 1.55; }
+
+.decision-head span { font-size: 16px; }
+.decision-head h2 { font-size: 37px; }
+.decision-head > b { font-size: 23px; }
+
+.action-waffle { grid-auto-columns: 34px; }
+.action-waffle > i { width: 34px; height: 34px; }
+.action-waffle b { font-size: 18px; }
+.share-labels { font-size: 17px; }
+
+.switch-group header strong { font-size: 27px; }
+.switch-group header span { font-size: 16px; }
+.switch-group header > b { font-size: 29px; }
+
+.fund-decision-row {
+  grid-template-columns: 54px 1fr 132px !important;
+  grid-template-rows: 70px 55px auto !important;
+  grid-template-areas:
+    "icon identity action"
+    "icon score nav"
+    "reason reason reason" !important;
+  column-gap: 18px !important;
+  row-gap: 8px !important;
+  padding: 14px 10px !important;
+  min-height: 190px !important;
+  height: auto !important;
+}
+.fund-decision-row > i { width: 44px; height: 44px; font-size: 27px; }
+.fund-identity { gap: 6px; }
+.fund-identity strong { font-size: 27px; }
+.fund-reason {
+  grid-area: reason;
+  margin: 2px 8px 0 62px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #40506a;
+  font-weight: 800;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+.replace-group .fund-reason b { color: var(--red); }
+.keep-group .fund-reason b { color: var(--green); }
+.fund-score label { font-size: 17px; }
+.fund-score label b { font-size: 19px; }
+.fund-score > div { height: 21px; border-radius: 11px; }
+.fund-score > div > em { height: 30px; }
+.fund-nav span, .fund-nav small { font-size: 15px; }
+.fund-nav > b { font-size: 24px; }
+.fund-action { font-size: 21px; padding: 12px 6px; }
+
+footer { font-size: 16px; }
+
+/* 手机宽度固定，高度按基金数量增长；不再压缩或截掉基金明细。 */
+.poster { min-height: 0; overflow: visible; }
+.main-grid { height: auto; min-height: 0; }
+.decision-panel { height: auto; min-height: 0; }
+.action-share { height: auto; min-height: 70px; }
+.action-waffle { display: flex; flex-wrap: wrap; max-width: 620px; }
+footer { display: none; }

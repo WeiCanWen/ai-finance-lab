@@ -39,6 +39,8 @@ share-data-ifind-skill A股数据查询/
 ├── requirements.txt         # 说明：iFinDPy 需通过 SDK 安装，pip 无法直接安装
 ├── 使用教程.md              # 详细图文教程
 ├── config.example.json      # MCP 配置示例（不含真实凭证）
+├── agents/
+│   └── openai.yaml           # Agent 配置（模型/行为约束）
 ├── scripts/
 │   └── share_data_ifind.py
 └── references/

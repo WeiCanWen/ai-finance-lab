@@ -33,7 +33,10 @@ fund-diagnosis-report-generator 基金诊断报告生成器/
     ├── run_ttskill_summary.py   # 命令行 / AI 入口
     ├── ttskill_summary.py       # 摘要生成主逻辑
     ├── core/                    # 取数、渲染、报告构建等模块
-    └── h5_report/               # H5 报告相关
+    └── h5_report/               # 可交互 H5 诊断报告（网页版）
+        ├── backend/             # Python 后端：解析/归一化/富化/本地服务
+        ├── frontend/            # 前端页面：index.html / app.js / 样式
+        └── scripts/             # 导出脚本 export_report.js
 ```
 
 ## 🚀 怎么用
@@ -62,7 +65,7 @@ release/
 
 AI 会自动调用 `src/run_ttskill_summary.py` 生成并返回 Summary 图片，无需指定 Python 文件或命令。
 
-### 方式 B：本地运行源码
+### 方式 C：本地运行源码
 
 ```bash
 python src/run_ttskill_summary.py "007343:10000,017469:6000,007605:12000,014110:8000,011035:9000"

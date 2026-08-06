@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>基金组合诊断摘要</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/elderly-mobile.css" />
+  </head>
+  <body>
+    <div class="toolbar" id="toolbar">
+      <strong>基金组合诊断摘要生成器 4.0</strong>
+      <label class="file-button"><input id="fileInput" type="file" accept=".json,.docx" />上传 JSON / DOCX</label>
+      <button id="saveButton" type="button">保存校对</button><button id="exportButton" type="button">导出 PNG</button>
+      <a id="downloadLink" class="download-link" target="_blank" rel="noreferrer"></a><span id="statusText"></span>
+    </div>
+    <main class="workspace">
+      <aside class="editor-panel" id="editorPanel"><div class="panel-head"><strong>标准化数据校对</strong><span>只影响本次摘要图</span></div><textarea id="jsonEditor" spellcheck="false"></textarea></aside>
+      <section class="preview-shell" id="previewShell">
+        <article class="poster" id="poster">
+          <header class="poster-header">
+            <div><h1 id="title">基金组合诊断摘要</h1><p>数据截至：<span id="reportDate">--</span>　｜　图形化行动建议版</p></div>
+            <div class="legend"><span><i class="dot reduce"></i>建议调出</span><span><i class="dot hold"></i>建议保留</span></div>
+          </header>
+
+          <section class="overview-band">
+            <div class="metric"><span>近一年收益</span><strong id="returnValue">--</strong><div class="mini-track"><i id="returnBar"></i></div></div>
+            <div class="metric"><span>最大回撤</span><strong id="drawdownValue">--</strong><div class="mini-track danger"><i id="drawdownBar"></i></div></div>
+            <div class="metric"><span>当前基金</span><strong id="fundCountValue">--</strong><small>评分样本 <b id="scoredCount">--</b> 只</small></div>
+            <div class="metric action-metric"><span>调整结论</span><strong id="actionValue">--</strong><small>调出＝降低或退出配置；保留＝维持现有配置</small></div>
+          </section>
+
+          <section class="portrait-summary">
+            <strong>核心建议</strong>
+            <p id="summarySentence">优先处理触发调出规则的基金，保留质量达标且未触发风险阈值的基金。</p>
+          </section>
+
+          <section class="main-grid">
+            <div class="decision-panel panel">
+              <div class="decision-head"><div><span>逐只基金量化诊断</span><h2>基金调出与保留建议</h2></div><b id="decisionRatio">--</b></div>
+              <div class="action-share">
+                <div class="action-waffle" id="actionWaffle" aria-label="基金调出、保留与观察数量方格图"></div>
+                <div class="share-labels"><span>调出 <b id="reducePercent">0%</b></span><span>保留 <b id="holdPercent">0%</b></span></div>
+              </div>
+              <section class="switch-group replace-group">
+                <header><div><strong>× 建议调出</strong><span>综合收益、质量与风险判断</span></div><b id="replaceCount">0只</b></header>
+                <div class="switch-list" id="replaceList"></div>
+              </section>
+              <section class="switch-group keep-group">
+                <header><div><strong>✓ 建议保留</strong><span>近期与长期表现具备支撑</span></div><b id="keepCount">0只</b></header>
+                <div class="switch-list" id="keepList"></div>
+              </section>
+              <div class="watch-strip" id="watchStrip"></div>
+            </div>
+          </section>
+          <footer><strong>说明：</strong>净值低于 1，或综合评价为一般 / 稍差 / 较差 / 差时触发调出；保留基金仍需持续跟踪业绩与回撤。<span id="riskNotice"></span></footer>
+        </article>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
