@@ -1,0 +1,5 @@
+# 本 Skill 依赖 iFinD Windows SDK 提供的 iFinDPy 模块，
+# 该模块需通过 SDK 自带的 installiFinDPy.py 安装到本机 Python 环境，
+# 无法通过 pip 直接安装。
+#
+# 脚本本身仅使用 Python 标准库，无需额外 pip 依赖。

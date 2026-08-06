@@ -13,13 +13,11 @@
 
 ## ⚙️ 前置依赖
 
-```
-akshare pandas openpyxl
+```bash
+pip install -r requirements.txt
 ```
 
-```bash
-pip install akshare pandas openpyxl
-```
+依赖：`akshare`、`pandas`、`openpyxl`。
 
 ## 🚀 怎么用
 

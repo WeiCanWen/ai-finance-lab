@@ -22,6 +22,19 @@
 
 ## 🚀 怎么用
 
+### 方式 A：直接运行 exe（无需 Python 环境）
+
+仓库 `release/` 目录下提供了独立的 Windows 预编译程序：
+
+```
+release/
+└── fund_realtime_estimation.exe
+```
+
+双击运行即可自动抓取数据并打开浏览器看板。适合没有 Python 环境的电脑。
+
+### 方式 B：源码运行
+
 ```bash
 python src/fetch_and_show.py
 ```
@@ -60,8 +73,11 @@ fund-realtime-estimation 基金实时估值/
 ├── README.md
 ├── src/
 │   └── fetch_and_show.py              # 取数 + 估值引擎 + HTML 生成
+├── release/
+│   └── fund_realtime_estimation.exe   # Windows 预编译程序（无需 Python）
 └── assets/
-    └── fund_estimation_dashboard.html  # 示例看板产物（由脚本运行生成）
+    ├── fund_estimation_dashboard.html  # 示例看板产物（由脚本运行生成）
+    └── fund_estimation_usage_guide.html  # 使用说明（浏览器打开查看）
 ```
 
 ## ⚠️ 说明

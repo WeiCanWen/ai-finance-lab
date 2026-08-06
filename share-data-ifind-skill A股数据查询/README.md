@@ -36,12 +36,14 @@
 share-data-ifind-skill A股数据查询/
 ├── README.md
 ├── SKILL.md
+├── requirements.txt         # 说明：iFinDPy 需通过 SDK 安装，pip 无法直接安装
 ├── 使用教程.md              # 详细图文教程
 ├── config.example.json      # MCP 配置示例（不含真实凭证）
 ├── scripts/
 │   └── share_data_ifind.py
 └── references/
-    └── ifind_sdk.md         # iFinD 接口映射
+    ├── ifind_sdk.md              # iFinD 接口映射
+    └── share-data-ifind-章节.md   # 原 PPT 中对应章节的 Markdown 源稿
 ```
 
 ## ⚠️ 说明

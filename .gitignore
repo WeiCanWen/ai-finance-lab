@@ -7,10 +7,10 @@ __pycache__/
 .venv/
 venv/
 
-# 构建产物 / 可执行文件
+# Python 构建产物
 dist/
 build/
-*.exe
+*.spec
 
 # 运行输出（由脚本生成，不入库）
 data/
